@@ -1,0 +1,16 @@
+{
+  "name": "mocha-tabela-casos",
+  "version": "1.0.0",
+  "description": "Projeto Mocha com testes baseados na tabela (PCE/AVL/Negativo)",
+  "type": "commonjs",
+  "scripts": {
+    "test": "mocha \"test/**/*.spec.js\" --reporter spec",
+    "test:watch": "mocha \"test/**/*.spec.js\" --watch",
+    "coverage": "nyc npm test"
+  },
+  "devDependencies": {
+    "chai": "^5.1.1",
+    "mocha": "^10.7.3",
+    "nyc": "^15.1.0"
+  }
+}
